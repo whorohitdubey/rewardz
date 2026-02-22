@@ -35,7 +35,7 @@ After pushing, your code will be on GitHub. Clone elsewhere with:
 ```bash
 git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
 cd YOUR_REPO
-cd "admin-panel/Backend Operations Control Panel (2)"
+cd admin-panel/app
 npm install
 npm run dev
 ```
